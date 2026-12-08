@@ -11,3 +11,5 @@ Because the app uses ES Modules (`type="module"`) and a Service Worker (`sw.js`)
 - **VS Code Live Server**: Right-click `index.html` → *Open with Live Server*
 - **Node.js**: `npx serve .`
 - **Python**: `python -m http.server 8080`
+
+- Live https://lucky920487.github.io/Bolkhata/
