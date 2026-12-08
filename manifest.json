@@ -1,0 +1,18 @@
+{
+  "name": "BolKhata — Voice Ledger & GST",
+  "short_name": "BolKhata",
+  "description": "Zero-typing Hinglish voice ledger, instant UPI credit recovery, and CA-ready GST compliance for Bharat's MSMEs.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%230f172a'/%3E%3Crect x='24' y='24' width='144' height='144' rx='28' fill='%2310b981' fill-opacity='0.15' stroke='%2310b981' stroke-width='6'/%3E%3Cpath d='M96 52a20 20 0 0 0-20 20v24a20 20 0 0 0 40 0V72a20 20 0 0 0-20-20z' fill='%2310b981'/%3E%3Cpath d='M62 96a34 34 0 0 0 68 0' fill='none' stroke='%2310b981' stroke-width='8' stroke-linecap='round'/%3E%3Cline x1='96' y1='130' x2='96' y2='148' stroke='%2310b981' stroke-width='8' stroke-linecap='round'/%3E%3Cline x1='76' y1='148' x2='116' y2='148' stroke='%2310b981' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
